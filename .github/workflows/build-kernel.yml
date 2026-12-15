@@ -22,9 +22,8 @@ jobs:
       CCACHE_NOHASHDIR: "true"
       CCACHE_HARDLINK: "true"
     steps:
-    - name: Check out
-      uses: actions/upload-artifact@v4
-
+    - name: checkout
+      uses: actions/checkout@v4
     - name: Read the configuration
       run: |
         CONFIG_ENV=config.properties
